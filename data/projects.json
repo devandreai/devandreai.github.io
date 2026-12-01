@@ -1,54 +1,54 @@
 {
   "items": [
     {
+      "id": "radar-tech",
+      "title": "Radar Tech",
+      "subtitle": "Coleta Assíncrona de Vagas & CLI em Python",
+      "description": "Aplicação em Python 3.15 com coleta assíncrona, gerenciamento reproduzível via uv, filtros configuráveis por stack/localidade e geração automática de relatórios em Markdown e HTML.",
+      "url": "https://github.com/devandreai/radar-tech",
+      "tags": ["Python 3.15", "uv", "Async", "CLI", "Automação"],
+      "featured": true,
+      "badge": "Python · Automação"
+    },
+    {
+      "id": "badass-scripts-bash",
+      "title": "Badass Scripts Bash",
+      "subtitle": "Automação & Produtividade em Linux",
+      "description": "Conjunto de scripts Shell/Bash criados para automatizar rotinas de terminal, organização de ambiente e tarefas recorrentes em sistemas Linux.",
+      "url": "https://github.com/devandreai/badass_scripts_bash",
+      "tags": ["Bash", "Shell Script", "Linux", "CLI"],
+      "featured": true,
+      "badge": "Linux · Shell"
+    },
+    {
       "id": "lorcana-chunks-study",
       "title": "Lorcana Chunks Study",
-      "subtitle": "Fullstack Monorepo com IA & NestJS",
-      "description": "Arquitetura Monorepo corporativa estruturada com Nx, backend desacoplado em Nest.js e frontend reativo em React com TypeScript. Desenvolvido com auxílio ativo de IA Generativa para aceleração de testes e engenharia.",
+      "subtitle": "Monorepo Nx com TypeScript & pnpm",
+      "description": "Estrutura de monorepo com Nx e pnpm, organizando aplicações e bibliotecas compartilhadas com tipagem em TypeScript e padrão modular.",
       "url": "https://github.com/devandreai/lorcana-chunks-study",
-      "tags": ["Nest.js", "Nx Monorepo", "React", "TypeScript", "IA Generativa"],
+      "tags": ["TypeScript", "Nx Monorepo", "pnpm"],
       "featured": true,
-      "badge": "Mais Recente"
+      "badge": "Monorepo · TS"
     },
     {
-      "id": "poc-fastify-nx-redis-grafana",
-      "title": "Fastify Enterprise Monorepo & Metrics",
-      "subtitle": "Alta Performance & Observabilidade",
-      "description": "Arquitetura de microsserviço de alta vazão com Fastify e Nx Monorepo. Implementação de cache em memória com Redis, persistência com MongoDB e telemetria completa via Grafana.",
-      "url": "https://github.com/devandreai/poc-fastify-nx-redis-grafana",
-      "tags": ["Fastify", "Nx Monorepo", "Redis", "MongoDB", "Grafana", "Docker"],
+      "id": "automacao-voluntaria",
+      "title": "Automação de Fluxo de Dublagens",
+      "subtitle": "Google Apps Script, Permissões & Deploy",
+      "description": "Sistema interno em projeto voluntário integrando Google Sheets, Docs e Drive para automatizar organização de pastas, roteiros e controle de permissões, com Git, ESLint, testes e deploy automatizado.",
+      "url": "#experiencia",
+      "tags": ["Google Apps Script", "Permissões", "ESLint", "Testes", "Git"],
       "featured": true,
-      "badge": "Enterprise"
+      "badge": "Operação · Voluntário"
     },
     {
-      "id": "terraform-aws-nodejs-serverless",
-      "title": "AWS Serverless IaC com Terraform",
-      "subtitle": "Infraestrutura como Código & Nuvem",
-      "description": "Automação completa de infraestrutura na nuvem AWS via Terraform (IaC). Provisionamento de AWS Lambda em Node.js, API Gateway, S3 e observabilidade no CloudWatch.",
-      "url": "https://github.com/devandreai/terraform-aws-nodejs-serverless",
-      "tags": ["AWS Lambda", "Terraform", "IaC", "Node.js", "CloudWatch"],
+      "id": "devandreai-portfolio",
+      "title": "devandreai.github.io",
+      "subtitle": "Portfólio Estático & Identidade Midnight Bloom",
+      "description": "Site pessoal estático desenvolvido com HTML, TailwindCSS v4 e Vanilla JavaScript, publicado no GitHub Pages e alinhado à identidade visual Midnight Bloom.",
+      "url": "https://github.com/devandreai/devandreai.github.io",
+      "tags": ["HTML5", "TailwindCSS v4", "JavaScript", "GitHub Pages"],
       "featured": true,
-      "badge": "Cloud AWS"
-    },
-    {
-      "id": "poc-nodejs-mongo-rabbitmq",
-      "title": "Arquitetura Assíncrona com RabbitMQ",
-      "subtitle": "Mensageria Desacoplada & Event-Driven",
-      "description": "Comunicação entre serviços orientada a eventos. Padrão Publisher/Subscriber com RabbitMQ para processamento assíncrono resiliente e persistência NoSQL em MongoDB.",
-      "url": "https://github.com/devandreai/poc-nodejs-mongo-rabbitmq",
-      "tags": ["Node.js", "RabbitMQ", "MongoDB", "Event-Driven", "Docker"],
-      "featured": true,
-      "badge": "Mensageria"
-    },
-    {
-      "id": "api-node-express-vitest",
-      "title": "API RESTful com Zod, Prisma & Vitest",
-      "subtitle": "Qualidade de Código & Testes Automatizados",
-      "description": "API em camadas limpas com validação rigorosa de schemas de dados via Zod, persistência com Prisma ORM e suíte robusta de testes automatizados com Vitest.",
-      "url": "https://github.com/devandreai/api-node-express-vitest",
-      "tags": ["TypeScript", "Vitest", "Zod", "Prisma", "Clean Architecture"],
-      "featured": true,
-      "badge": "Qualidade / TDD"
+      "badge": "Web · Portfólio"
     }
   ]
 }

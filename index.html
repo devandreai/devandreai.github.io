@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>André Valverde | Desenvolvedor Backend · Cloud AWS</title>
-  <meta name="description" content="Engenheiro de Software Backend especializado em Node.js, TypeScript, Cloud AWS e microsserviços. 3x AWS Certified." />
+  <title>André Valverde | Desenvolvedor Backend · Cloud, DevOps e Automação</title>
+  <meta name="description" content="Desenvolvedor Backend (Go, Node.js, TypeScript) com 3 certificações AWS, Linux e Docker, direcionado a Cloud, DevOps e automação operacional com segurança integrada." />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -15,48 +15,52 @@
   <script src="https://unpkg.com/@tailwindcss/browser@4"></script>
 </head>
 
-<body class="bg-zinc-950 text-zinc-100 font-sans antialiased selection:bg-indigo-500 selection:text-white min-h-screen flex flex-col">
+<body class="bg-[#090A1E] text-zinc-100 font-sans antialiased selection:bg-[#E05297] selection:text-white min-h-screen flex flex-col">
 
-  <!-- Glow Background Accents -->
+  <!-- Midnight Bloom Background Glows -->
   <div class="fixed inset-0 overflow-hidden pointer-events-none -z-10">
-    <div class="absolute -top-40 -left-40 w-96 h-96 bg-indigo-600/10 rounded-full blur-3xl"></div>
-    <div class="absolute top-1/3 -right-40 w-96 h-96 bg-blue-600/10 rounded-full blur-3xl"></div>
-    <div class="absolute -bottom-40 left-1/3 w-96 h-96 bg-amber-600/5 rounded-full blur-3xl"></div>
+    <div class="absolute -top-40 -left-40 w-[28rem] h-[28rem] bg-[#7B2CBF]/20 rounded-full blur-3xl"></div>
+    <div class="absolute top-1/3 -right-40 w-[28rem] h-[28rem] bg-[#E05297]/15 rounded-full blur-3xl"></div>
+    <div class="absolute -bottom-40 left-1/3 w-[26rem] h-[26rem] bg-[#FFC2E0]/10 rounded-full blur-3xl"></div>
   </div>
 
+  <!-- Top Midnight Bloom Accent -->
+  <div class="h-1 w-full bg-gradient-to-r from-[#090A1E] via-[#7B2CBF] via-60% to-[#FFC2E0]"></div>
+
   <!-- Header / Navbar -->
-  <header class="sticky top-0 z-50 bg-zinc-950/80 backdrop-blur-md border-b border-zinc-800/80">
+  <header class="sticky top-0 z-50 bg-[#090A1E]/85 backdrop-blur-md border-b border-[#2A1651]">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
 
       <!-- Brand Logo -->
-      <a href="index.html" class="flex items-center gap-2 group">
-        <div class="w-8 h-8 rounded-lg bg-gradient-to-tr from-indigo-500 to-blue-600 flex items-center justify-center font-mono font-bold text-white shadow-lg shadow-indigo-500/20 group-hover:scale-105 transition-transform">
+      <a href="index.html" class="flex items-center gap-2.5 group">
+        <div class="w-8 h-8 rounded-lg bg-gradient-to-tr from-[#2A1651] via-[#7B2CBF] to-[#E05297] flex items-center justify-center font-mono font-bold text-white shadow-lg shadow-[#7B2CBF]/30 group-hover:scale-105 transition-transform">
           AV
         </div>
-        <span class="font-semibold text-lg tracking-tight group-hover:text-indigo-400 transition-colors">
+        <span class="font-semibold text-lg tracking-tight group-hover:text-[#FFC2E0] transition-colors">
           André Valverde
         </span>
       </a>
 
       <!-- Desktop Navigation -->
       <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-zinc-300">
-        <a href="#sobre" class="hover:text-white transition-colors">Sobre</a>
-        <a href="#projetos" class="hover:text-white transition-colors">Projetos</a>
-        <a href="#certificacoes" class="hover:text-white transition-colors">Certificações AWS</a>
-        <a href="#tecnologias" class="hover:text-white transition-colors">Stack</a>
-        <a href="pages/articles.html" class="hover:text-white transition-colors">Artigos</a>
-        <a href="pages/videos.html" class="hover:text-white transition-colors">Vídeos</a>
+        <a href="#sobre" class="hover:text-[#FFC2E0] transition-colors">Sobre</a>
+        <a href="#certificacoes" class="hover:text-[#FFC2E0] transition-colors">Certificações AWS</a>
+        <a href="#projetos" class="hover:text-[#FFC2E0] transition-colors">Projetos</a>
+        <a href="#tecnologias" class="hover:text-[#FFC2E0] transition-colors">Stack</a>
+        <a href="#experiencia" class="hover:text-[#FFC2E0] transition-colors">Trajetória</a>
+        <a href="pages/articles.html" class="hover:text-[#FFC2E0] transition-colors">Artigos</a>
+        <a href="pages/videos.html" class="hover:text-[#FFC2E0] transition-colors">Vídeos</a>
       </nav>
 
       <!-- Action Buttons -->
       <div class="hidden md:flex items-center gap-3">
-        <a href="https://github.com/devandreai" target="_blank" rel="noopener noreferrer" class="p-2 text-zinc-400 hover:text-white transition-colors" title="GitHub">
+        <a href="https://github.com/devandreai" target="_blank" rel="noopener noreferrer" class="p-2 text-zinc-400 hover:text-[#FFC2E0] transition-colors" title="GitHub">
           <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
         </a>
-        <a href="https://www.linkedin.com/in/devandreai" target="_blank" rel="noopener noreferrer" class="p-2 text-zinc-400 hover:text-white transition-colors" title="LinkedIn">
+        <a href="https://www.linkedin.com/in/devandreai" target="_blank" rel="noopener noreferrer" class="p-2 text-zinc-400 hover:text-[#FFC2E0] transition-colors" title="LinkedIn">
           <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
         </a>
-        <a href="mailto:devandrecontact@gmail.com" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 text-xs font-semibold rounded-lg bg-indigo-600 hover:bg-indigo-500 text-white shadow-sm shadow-indigo-600/30 transition-all">
+        <a href="mailto:devandrecontact@gmail.com" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 text-xs font-semibold rounded-lg bg-gradient-to-r from-[#7B2CBF] to-[#E05297] hover:opacity-90 text-white shadow-sm shadow-[#7B2CBF]/30 transition-all">
           Contato
         </a>
       </div>
@@ -71,23 +75,24 @@
     </div>
 
     <!-- Mobile Drawer -->
-    <div id="mobile-drawer" class="hidden md:hidden px-4 pt-2 pb-6 border-t border-zinc-800 bg-zinc-950/95 space-y-3">
-      <a href="#sobre" class="block py-1.5 text-zinc-300 hover:text-white">Sobre</a>
-      <a href="#projetos" class="block py-1.5 text-zinc-300 hover:text-white">Projetos</a>
-      <a href="#certificacoes" class="block py-1.5 text-zinc-300 hover:text-white">Certificações AWS</a>
-      <a href="#tecnologias" class="block py-1.5 text-zinc-300 hover:text-white">Stack</a>
-      <a href="pages/articles.html" class="block py-1.5 text-zinc-300 hover:text-white">Artigos</a>
-      <a href="pages/videos.html" class="block py-1.5 text-zinc-300 hover:text-white">Vídeos</a>
+    <div id="mobile-drawer" class="hidden md:hidden px-4 pt-2 pb-6 border-t border-[#2A1651] bg-[#090A1E]/95 space-y-3">
+      <a href="#sobre" class="block py-1.5 text-zinc-300 hover:text-[#FFC2E0]">Sobre</a>
+      <a href="#certificacoes" class="block py-1.5 text-zinc-300 hover:text-[#FFC2E0]">Certificações AWS</a>
+      <a href="#projetos" class="block py-1.5 text-zinc-300 hover:text-[#FFC2E0]">Projetos</a>
+      <a href="#tecnologias" class="block py-1.5 text-zinc-300 hover:text-[#FFC2E0]">Stack</a>
+      <a href="#experiencia" class="block py-1.5 text-zinc-300 hover:text-[#FFC2E0]">Trajetória</a>
+      <a href="pages/articles.html" class="block py-1.5 text-zinc-300 hover:text-[#FFC2E0]">Artigos</a>
+      <a href="pages/videos.html" class="block py-1.5 text-zinc-300 hover:text-[#FFC2E0]">Vídeos</a>
       <div class="pt-3 flex gap-3">
-        <a href="https://github.com/devandreai" target="_blank" class="px-3 py-1.5 text-xs font-semibold rounded-md bg-zinc-800 text-zinc-200">GitHub</a>
-        <a href="https://www.linkedin.com/in/devandreai" target="_blank" class="px-3 py-1.5 text-xs font-semibold rounded-md bg-zinc-800 text-zinc-200">LinkedIn</a>
-        <a href="mailto:devandrecontact@gmail.com" class="px-3 py-1.5 text-xs font-semibold rounded-md bg-indigo-600 text-white">Contato</a>
+        <a href="https://github.com/devandreai" target="_blank" class="px-3 py-1.5 text-xs font-semibold rounded-md bg-[#2A1651] text-[#FFC2E0]">GitHub</a>
+        <a href="https://www.linkedin.com/in/devandreai" target="_blank" class="px-3 py-1.5 text-xs font-semibold rounded-md bg-[#2A1651] text-[#FFC2E0]">LinkedIn</a>
+        <a href="mailto:devandrecontact@gmail.com" class="px-3 py-1.5 text-xs font-semibold rounded-md bg-gradient-to-r from-[#7B2CBF] to-[#E05297] text-white">Contato</a>
       </div>
     </div>
   </header>
 
   <!-- Hero Section -->
-  <section id="sobre" class="relative pt-12 pb-20 md:pt-20 md:pb-28 border-b border-zinc-800/80">
+  <section id="sobre" class="relative pt-12 pb-20 md:pt-20 md:pb-28 border-b border-[#2A1651]">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
 
@@ -95,58 +100,59 @@
         <div class="lg:col-span-7 space-y-6">
 
           <!-- Availability Badge -->
-          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-medium bg-emerald-500/10 border border-emerald-500/20 text-emerald-400">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full text-xs font-medium bg-[#7B2CBF]/15 border border-[#E05297]/35 text-[#FFC2E0]">
             <span class="relative flex h-2 w-2">
-              <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
-              <span class="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
+              <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#E05297] opacity-75"></span>
+              <span class="relative inline-flex rounded-full h-2 w-2 bg-[#E05297]"></span>
             </span>
-            Disponível para oportunidades · Remoto (CLT / PJ)
+            Disponível · Remoto (Brasil) e presencial/híbrido (Betim, Contagem e BH)
           </div>
 
           <!-- Titles -->
           <div class="space-y-2">
+            <div class="font-mono text-xs text-[#E05297]">&gt;_ @devandreai</div>
             <h1 class="text-4xl sm:text-5xl font-extrabold tracking-tight text-white leading-tight">
               André Valverde
             </h1>
-            <h2 class="text-xl sm:text-2xl font-medium text-indigo-400 font-mono">
-              Desenvolvedor Backend · Cloud AWS
+            <h2 class="text-xl sm:text-2xl font-medium bg-gradient-to-r from-[#FFC2E0] via-[#E05297] to-[#9D4EDD] bg-clip-text text-transparent font-mono">
+              Desenvolvedor Backend · Cloud, DevOps &amp; Automação
             </h2>
           </div>
 
           <!-- Description -->
-          <p class="text-base sm:text-lg text-zinc-400 leading-relaxed max-w-2xl">
-            Bacharel em <strong>Sistemas de Informação</strong> pela PUC Minas com mais de 3 anos de experiência em engenharia de software backend. Especializado na construção de APIs RESTful de alta escala com <strong>Node.js</strong>, <strong>TypeScript</strong>, arquitetura em nuvem <strong>AWS</strong> e mensageria assíncrona.
+          <p class="text-base sm:text-lg text-zinc-300/90 leading-relaxed max-w-2xl">
+            Bacharel em <strong>Sistemas de Informação</strong> pela PUC Minas, com experiência profissional em sistemas backend, APIs, microsserviços, mensageria e sustentação em produção (<strong>Go</strong>, <strong>Node.js</strong> e <strong>TypeScript</strong>). Possui três certificações <strong>AWS</strong> e vivência prática com <strong>Linux</strong>, <strong>Docker</strong> e publicação em nuvem — direcionando sua atuação para <strong>Cloud, DevOps e automação operacional</strong> com segurança integrada, com aprofundamento atual em <strong>Python</strong> e <strong>Microsoft Azure</strong>.
           </p>
 
           <!-- Highlights Chips -->
           <div class="flex flex-wrap gap-2 pt-1">
-            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg text-xs font-medium bg-zinc-900 border border-zinc-800 text-zinc-300">
+            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg text-xs font-medium bg-[#130D2B] border border-[#7B2CBF]/40 text-[#FFC2E0]">
               🏆 3x AWS Certified
             </span>
-            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg text-xs font-medium bg-zinc-900 border border-zinc-800 text-zinc-300">
-              ⚡ Fastify & NestJS
+            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg text-xs font-medium bg-[#130D2B] border border-[#7B2CBF]/40 text-zinc-200">
+              🐧 Linux &amp; Docker
             </span>
-            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg text-xs font-medium bg-zinc-900 border border-zinc-800 text-zinc-300">
-              📨 Kafka & RabbitMQ
+            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg text-xs font-medium bg-[#130D2B] border border-[#7B2CBF]/40 text-zinc-200">
+              📨 Kafka &amp; RabbitMQ
             </span>
-            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg text-xs font-medium bg-zinc-900 border border-zinc-800 text-zinc-300">
-              🤖 GenAI no ciclo dev
+            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg text-xs font-medium bg-[#130D2B] border border-[#E05297]/40 text-[#FFC2E0]">
+              ⚙️ Python &amp; Azure (em foco)
             </span>
           </div>
 
           <!-- CTAs -->
           <div class="flex flex-wrap items-center gap-4 pt-4">
-            <a href="#projetos" class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl font-semibold text-sm bg-indigo-600 hover:bg-indigo-500 text-white shadow-lg shadow-indigo-600/25 transition-all hover:scale-[1.02]">
+            <a href="#projetos" class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl font-semibold text-sm bg-gradient-to-r from-[#7B2CBF] to-[#E05297] hover:opacity-95 text-white shadow-lg shadow-[#7B2CBF]/30 transition-all hover:scale-[1.02]">
               Ver Projetos
               <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
             </a>
 
-            <a href="https://github.com/devandreai" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl font-semibold text-sm bg-zinc-900 hover:bg-zinc-800 border border-zinc-800 text-zinc-200 transition-all">
+            <a href="https://github.com/devandreai" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl font-semibold text-sm bg-[#130D2B] hover:bg-[#2A1651] border border-[#7B2CBF]/40 text-zinc-100 transition-all">
               <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
               GitHub
             </a>
 
-            <a href="https://www.credly.com/users/devandrets/badges" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl font-semibold text-sm bg-amber-500/10 hover:bg-amber-500/20 border border-amber-500/30 text-amber-300 transition-all">
+            <a href="https://www.credly.com/users/devandreai" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl font-semibold text-sm bg-[#2A1651]/70 hover:bg-[#2A1651] border border-[#E05297]/40 text-[#FFC2E0] transition-all">
               <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-2 16l-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z"/></svg>
               Credly Oficial
             </a>
@@ -157,13 +163,13 @@
         <!-- Hero Photo -->
         <div class="lg:col-span-5 flex justify-center">
           <div class="relative group">
-            <div class="absolute -inset-1 rounded-3xl bg-gradient-to-tr from-indigo-600 via-blue-500 to-amber-500 opacity-30 blur-xl group-hover:opacity-50 transition-opacity"></div>
-            <div class="relative w-72 sm:w-80 h-96 rounded-2xl overflow-hidden border border-zinc-800 bg-zinc-900 shadow-2xl">
+            <div class="absolute -inset-1 rounded-3xl bg-gradient-to-tr from-[#2A1651] via-[#7B2CBF] to-[#E05297] opacity-45 blur-xl group-hover:opacity-65 transition-opacity"></div>
+            <div class="relative w-72 sm:w-80 h-96 rounded-2xl overflow-hidden border border-[#7B2CBF]/40 bg-[#130D2B] shadow-2xl">
               <img src="assets/images/profile.jpg" alt="André Valverde" class="w-full h-full object-cover object-top filter contrast-[1.02]" />
-              <div class="absolute inset-0 bg-gradient-to-t from-zinc-950/80 via-transparent to-transparent"></div>
+              <div class="absolute inset-0 bg-gradient-to-t from-[#090A1E]/85 via-transparent to-transparent"></div>
               <div class="absolute bottom-4 left-4 right-4 text-center">
-                <span class="inline-block text-xs font-mono font-medium text-zinc-300 bg-zinc-900/90 border border-zinc-700/80 px-3 py-1 rounded-full backdrop-blur-sm">
-                  Belo Horizonte, MG · Remoto
+                <span class="inline-block text-xs font-mono font-medium text-[#FFC2E0] bg-[#090A1E]/90 border border-[#7B2CBF]/50 px-3 py-1 rounded-full backdrop-blur-sm">
+                  Juatuba / RMBH, MG · Remoto &amp; Região
                 </span>
               </div>
             </div>
@@ -175,18 +181,18 @@
   </section>
 
   <!-- AWS Certifications Section -->
-  <section id="certificacoes" class="py-16 md:py-24 border-b border-zinc-800/80 bg-zinc-900/30">
+  <section id="certificacoes" class="py-16 md:py-24 border-b border-[#2A1651] bg-[#130D2B]/35">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 
       <div class="text-center max-w-2xl mx-auto mb-12 space-y-3">
-        <h2 class="text-xs font-mono font-bold tracking-wider uppercase text-indigo-400">
-          Reconhecimento & Competência
+        <h2 class="text-xs font-mono font-bold tracking-wider uppercase text-[#E05297]">
+          Credenciais Verificáveis
         </h2>
         <h3 class="text-3xl font-extrabold text-white">
           Certificações Oficiais AWS
         </h3>
-        <p class="text-sm sm:text-base text-zinc-400">
-          Credenciais técnicas emitidas pela Amazon Web Services e com verificação pública direta no Credly.
+        <p class="text-sm sm:text-base text-zinc-300/85">
+          Certificações emitidas pela Amazon Web Services com verificação pública direta no Credly.
         </p>
       </div>
 
@@ -194,52 +200,52 @@
       <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
 
         <!-- SAA-C03 -->
-        <div class="rounded-2xl p-6 bg-zinc-900/80 border border-zinc-800 hover:border-indigo-500/50 transition-all flex flex-col items-center text-center group">
+        <div class="rounded-2xl p-6 bg-[#130D2B]/85 border border-[#7B2CBF]/30 hover:border-[#E05297]/60 transition-all flex flex-col items-center text-center group">
           <a href="https://www.credly.com/badges/9fc88423-9b3f-4084-8e5d-77d1ffc44d0c/public_url" target="_blank" rel="noopener noreferrer" class="block group-hover:scale-105 transition-transform mb-4">
             <img src="https://images.credly.com/size/340x340/images/0e284c3f-5164-4b21-8660-0d84737941bc/image.png" alt="AWS Certified Solutions Architect Associate" class="w-32 h-32 object-contain" />
           </a>
           <h4 class="text-lg font-bold text-white mb-1">
             Solutions Architect – Associate
           </h4>
-          <span class="text-xs font-mono text-zinc-400 mb-3">SAA-C03 · 2025 – 2028</span>
-          <p class="text-xs text-zinc-400 leading-relaxed mb-4">
+          <span class="text-xs font-mono text-[#FFC2E0]/85 mb-3">SAA-C03 · 2025 – 2028</span>
+          <p class="text-xs text-zinc-300/85 leading-relaxed mb-4">
             Arquitetura resiliente, de alta disponibilidade, segura e com otimização de custos na nuvem AWS.
           </p>
-          <a href="https://www.credly.com/badges/9fc88423-9b3f-4084-8e5d-77d1ffc44d0c/public_url" target="_blank" rel="noopener noreferrer" class="mt-auto text-xs font-semibold text-indigo-400 hover:text-indigo-300 inline-flex items-center gap-1">
+          <a href="https://www.credly.com/badges/9fc88423-9b3f-4084-8e5d-77d1ffc44d0c/public_url" target="_blank" rel="noopener noreferrer" class="mt-auto text-xs font-semibold text-[#E05297] hover:text-[#FFC2E0] inline-flex items-center gap-1 transition-colors">
             Verificar no Credly ↗
           </a>
         </div>
 
         <!-- DVA-C02 -->
-        <div class="rounded-2xl p-6 bg-zinc-900/80 border border-zinc-800 hover:border-indigo-500/50 transition-all flex flex-col items-center text-center group">
+        <div class="rounded-2xl p-6 bg-[#130D2B]/85 border border-[#7B2CBF]/30 hover:border-[#E05297]/60 transition-all flex flex-col items-center text-center group">
           <a href="https://www.credly.com/badges/8c8b0a1a-b66f-45a8-a0c0-e0b065733e0c/public_url" target="_blank" rel="noopener noreferrer" class="block group-hover:scale-105 transition-transform mb-4">
             <img src="https://images.credly.com/size/340x340/images/b9feab85-1a43-4f6c-99a5-631b88d5461b/image.png" alt="AWS Certified Developer Associate" class="w-32 h-32 object-contain" />
           </a>
           <h4 class="text-lg font-bold text-white mb-1">
             Developer – Associate
           </h4>
-          <span class="text-xs font-mono text-zinc-400 mb-3">DVA-C02 · 2025 – 2028</span>
-          <p class="text-xs text-zinc-400 leading-relaxed mb-4">
-            Desenvolvimento e deployment de aplicações serverless, APIs, SDKs e pipelines de CI/CD nativos na AWS.
+          <span class="text-xs font-mono text-[#FFC2E0]/85 mb-3">DVA-C02 · 2025 – 2028</span>
+          <p class="text-xs text-zinc-300/85 leading-relaxed mb-4">
+            Desenvolvimento, integração com serviços AWS, segurança, monitoramento e implantação de aplicações na nuvem.
           </p>
-          <a href="https://www.credly.com/badges/8c8b0a1a-b66f-45a8-a0c0-e0b065733e0c/public_url" target="_blank" rel="noopener noreferrer" class="mt-auto text-xs font-semibold text-indigo-400 hover:text-indigo-300 inline-flex items-center gap-1">
+          <a href="https://www.credly.com/badges/8c8b0a1a-b66f-45a8-a0c0-e0b065733e0c/public_url" target="_blank" rel="noopener noreferrer" class="mt-auto text-xs font-semibold text-[#E05297] hover:text-[#FFC2E0] inline-flex items-center gap-1 transition-colors">
             Verificar no Credly ↗
           </a>
         </div>
 
         <!-- CLF-C02 -->
-        <div class="rounded-2xl p-6 bg-zinc-900/80 border border-zinc-800 hover:border-indigo-500/50 transition-all flex flex-col items-center text-center group">
+        <div class="rounded-2xl p-6 bg-[#130D2B]/85 border border-[#7B2CBF]/30 hover:border-[#E05297]/60 transition-all flex flex-col items-center text-center group">
           <a href="https://www.credly.com/badges/60ba7641-64bb-44f2-9be7-48d6e7395066/public_url" target="_blank" rel="noopener noreferrer" class="block group-hover:scale-105 transition-transform mb-4">
             <img src="https://images.credly.com/size/340x340/images/00634f82-b07f-4bbd-a6bb-53de397fc3a6/image.png" alt="AWS Certified Cloud Practitioner" class="w-32 h-32 object-contain" />
           </a>
           <h4 class="text-lg font-bold text-white mb-1">
             Cloud Practitioner
           </h4>
-          <span class="text-xs font-mono text-zinc-400 mb-3">CLF-C02 · 2024 – 2028</span>
-          <p class="text-xs text-zinc-400 leading-relaxed mb-4">
-            Domínio abrangente da infraestrutura global, princípios de segurança e governança de serviços da nuvem.
+          <span class="text-xs font-mono text-[#FFC2E0]/85 mb-3">CLF-C02 · 2024 – 2028</span>
+          <p class="text-xs text-zinc-300/85 leading-relaxed mb-4">
+            Fundamentos da infraestrutura global, princípios de segurança, permissões e governança na nuvem AWS.
           </p>
-          <a href="https://www.credly.com/badges/60ba7641-64bb-44f2-9be7-48d6e7395066/public_url" target="_blank" rel="noopener noreferrer" class="mt-auto text-xs font-semibold text-indigo-400 hover:text-indigo-300 inline-flex items-center gap-1">
+          <a href="https://www.credly.com/badges/60ba7641-64bb-44f2-9be7-48d6e7395066/public_url" target="_blank" rel="noopener noreferrer" class="mt-auto text-xs font-semibold text-[#E05297] hover:text-[#FFC2E0] inline-flex items-center gap-1 transition-colors">
             Verificar no Credly ↗
           </a>
         </div>
@@ -248,9 +254,9 @@
 
       <!-- Credly Profile Banner Link -->
       <div class="mt-10 text-center">
-        <a href="https://www.credly.com/users/devandrets/badges" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-xs font-semibold bg-zinc-900 hover:bg-zinc-800 border border-zinc-700 text-zinc-300 hover:text-white transition-all">
-          <span>Verificar todas as credenciais no perfil oficial do Credly</span>
-          <svg class="w-4 h-4 text-indigo-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+        <a href="https://www.credly.com/users/devandreai" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-xs font-semibold bg-[#130D2B] hover:bg-[#2A1651] border border-[#7B2CBF]/40 text-[#FFC2E0] transition-all">
+          <span>Verificar todas as credenciais no Credly (@devandreai)</span>
+          <svg class="w-4 h-4 text-[#E05297]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
         </a>
       </div>
 
@@ -258,22 +264,22 @@
   </section>
 
   <!-- Featured Projects Section -->
-  <section id="projetos" class="py-16 md:py-24 border-b border-zinc-800/80">
+  <section id="projetos" class="py-16 md:py-24 border-b border-[#2A1651]">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 
       <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
         <div class="space-y-2">
-          <h2 class="text-xs font-mono font-bold tracking-wider uppercase text-indigo-400">
-            Portfólio de Engenharia
+          <h2 class="text-xs font-mono font-bold tracking-wider uppercase text-[#E05297]">
+            Repositórios &amp; Entregas Reais
           </h2>
           <h3 class="text-3xl font-extrabold text-white">
             Projetos em Destaque
           </h3>
-          <p class="text-sm sm:text-base text-zinc-400 max-w-xl">
-            Aplicações reais, monorepos corporativos, automação de nuvem e microsserviços desacoplados.
+          <p class="text-sm sm:text-base text-zinc-300/85 max-w-xl">
+            Automação em Python e Bash, organização modular em TypeScript e sistemas internos em operação.
           </p>
         </div>
-        <a href="https://github.com/devandreai?tab=repositories" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-semibold text-indigo-400 hover:text-indigo-300">
+        <a href="https://github.com/devandreai?tab=repositories" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-semibold text-[#E05297] hover:text-[#FFC2E0] transition-colors">
           Ver todos no GitHub ↗
         </a>
       </div>
@@ -281,39 +287,114 @@
       <!-- Projects Container -->
       <div id="projects-container" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
 
-        <!-- Project 1: Lorcana Chunks Study (Destaque Principal) -->
-        <div class="rounded-2xl p-6 bg-zinc-900/70 border border-indigo-500/30 hover:border-indigo-500/60 hover:bg-zinc-900 transition-all flex flex-col justify-between group shadow-lg shadow-indigo-950/20">
+        <!-- Project 1: Radar Tech -->
+        <div class="rounded-2xl p-6 bg-[#130D2B]/80 border border-[#E05297]/40 hover:border-[#FFC2E0]/70 hover:bg-[#191138] transition-all flex flex-col justify-between group shadow-lg shadow-[#7B2CBF]/15">
           <div class="space-y-3">
             <div class="flex items-center justify-between gap-2">
-              <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-mono font-medium border bg-indigo-500/10 text-indigo-400 border-indigo-500/30">
-                ✨ Mais Recente / IA
+              <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-mono font-medium border bg-[#7B2CBF]/25 text-[#FFC2E0] border-[#E05297]/40">
+                Python · Automação
               </span>
-              <a href="https://github.com/devandreai/lorcana-chunks-study" target="_blank" rel="noopener noreferrer" class="text-zinc-400 hover:text-white transition-colors" title="Ver no GitHub">
+              <a href="https://github.com/devandreai/radar-tech" target="_blank" rel="noopener noreferrer" class="text-zinc-400 hover:text-[#FFC2E0] transition-colors" title="Ver no GitHub">
                 <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
               </a>
             </div>
             <div>
-              <h4 class="text-lg font-bold text-white group-hover:text-indigo-400 transition-colors">
+              <h4 class="text-lg font-bold text-white group-hover:text-[#FFC2E0] transition-colors">
+                Radar Tech
+              </h4>
+              <p class="text-xs font-mono text-zinc-400 mt-0.5">
+                Coleta Assíncrona de Vagas &amp; CLI em Python
+              </p>
+            </div>
+            <p class="text-xs sm:text-sm text-zinc-300/85 leading-relaxed">
+              Aplicação em Python 3.15 com coleta assíncrona de múltiplas fontes, ambiente reproduzível com uv, filtros configuráveis e geração de relatórios em Markdown e HTML.
+            </p>
+          </div>
+          <div class="pt-6 space-y-4">
+            <div class="flex flex-wrap gap-1.5">
+              <span class="inline-block px-2 py-0.5 rounded text-[11px] font-mono bg-[#090A1E] text-[#FFC2E0]/90 border border-[#2A1651]">Python 3.15</span>
+              <span class="inline-block px-2 py-0.5 rounded text-[11px] font-mono bg-[#090A1E] text-[#FFC2E0]/90 border border-[#2A1651]">uv</span>
+              <span class="inline-block px-2 py-0.5 rounded text-[11px] font-mono bg-[#090A1E] text-[#FFC2E0]/90 border border-[#2A1651]">Async</span>
+              <span class="inline-block px-2 py-0.5 rounded text-[11px] font-mono bg-[#090A1E] text-[#FFC2E0]/90 border border-[#2A1651]">CLI</span>
+            </div>
+            <div class="pt-2 border-t border-[#2A1651]">
+              <a href="https://github.com/devandreai/radar-tech" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-semibold text-[#E05297] hover:text-[#FFC2E0] transition-colors">
+                <span>Ver repositório no GitHub</span>
+                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2: Badass Scripts Bash -->
+        <div class="rounded-2xl p-6 bg-[#130D2B]/80 border border-[#7B2CBF]/30 hover:border-[#E05297]/60 hover:bg-[#191138] transition-all flex flex-col justify-between group">
+          <div class="space-y-3">
+            <div class="flex items-center justify-between gap-2">
+              <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-mono font-medium border bg-[#2A1651]/70 text-[#FFC2E0] border-[#7B2CBF]/45">
+                Linux · Shell
+              </span>
+              <a href="https://github.com/devandreai/badass_scripts_bash" target="_blank" rel="noopener noreferrer" class="text-zinc-400 hover:text-[#FFC2E0] transition-colors" title="Ver no GitHub">
+                <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+              </a>
+            </div>
+            <div>
+              <h4 class="text-lg font-bold text-white group-hover:text-[#FFC2E0] transition-colors">
+                Badass Scripts Bash
+              </h4>
+              <p class="text-xs font-mono text-zinc-400 mt-0.5">
+                Automação &amp; Utilitários de Terminal
+              </p>
+            </div>
+            <p class="text-xs sm:text-sm text-zinc-300/85 leading-relaxed">
+              Coleção de scripts em Shell/Bash para automação de tarefas recorrentes, manipulação de arquivos e produtividade no ambiente Linux.
+            </p>
+          </div>
+          <div class="pt-6 space-y-4">
+            <div class="flex flex-wrap gap-1.5">
+              <span class="inline-block px-2 py-0.5 rounded text-[11px] font-mono bg-[#090A1E] text-[#FFC2E0]/90 border border-[#2A1651]">Bash</span>
+              <span class="inline-block px-2 py-0.5 rounded text-[11px] font-mono bg-[#090A1E] text-[#FFC2E0]/90 border border-[#2A1651]">Shell Script</span>
+              <span class="inline-block px-2 py-0.5 rounded text-[11px] font-mono bg-[#090A1E] text-[#FFC2E0]/90 border border-[#2A1651]">Linux</span>
+            </div>
+            <div class="pt-2 border-t border-[#2A1651]">
+              <a href="https://github.com/devandreai/badass_scripts_bash" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-semibold text-[#E05297] hover:text-[#FFC2E0] transition-colors">
+                <span>Ver repositório no GitHub</span>
+                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3: Lorcana Chunks Study -->
+        <div class="rounded-2xl p-6 bg-[#130D2B]/80 border border-[#7B2CBF]/30 hover:border-[#E05297]/60 hover:bg-[#191138] transition-all flex flex-col justify-between group">
+          <div class="space-y-3">
+            <div class="flex items-center justify-between gap-2">
+              <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-mono font-medium border bg-[#2A1651]/70 text-[#FFC2E0] border-[#7B2CBF]/45">
+                Monorepo · TS
+              </span>
+              <a href="https://github.com/devandreai/lorcana-chunks-study" target="_blank" rel="noopener noreferrer" class="text-zinc-400 hover:text-[#FFC2E0] transition-colors" title="Ver no GitHub">
+                <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+              </a>
+            </div>
+            <div>
+              <h4 class="text-lg font-bold text-white group-hover:text-[#FFC2E0] transition-colors">
                 Lorcana Chunks Study
               </h4>
               <p class="text-xs font-mono text-zinc-400 mt-0.5">
-                Fullstack Monorepo com IA & Nest.js
+                Monorepo Nx com TypeScript &amp; pnpm
               </p>
             </div>
-            <p class="text-xs sm:text-sm text-zinc-400 leading-relaxed">
-              Arquitetura Monorepo corporativa estruturada com Nx, backend desacoplado em Nest.js e frontend reativo em React com TypeScript. Desenvolvido com auxílio de IA Generativa para aceleração de engenharia e testes.
+            <p class="text-xs sm:text-sm text-zinc-300/85 leading-relaxed">
+              Estrutura de monorepo com Nx e pnpm, organizando aplicações e bibliotecas compartilhadas com isolamento de dependências e tipagem estrita.
             </p>
           </div>
           <div class="pt-6 space-y-4">
             <div class="flex flex-wrap gap-1.5">
-              <span class="inline-block px-2 py-0.5 rounded text-[11px] font-mono bg-zinc-950 text-zinc-300 border border-zinc-800">Nest.js</span>
-              <span class="inline-block px-2 py-0.5 rounded text-[11px] font-mono bg-zinc-950 text-zinc-300 border border-zinc-800">Nx Monorepo</span>
-              <span class="inline-block px-2 py-0.5 rounded text-[11px] font-mono bg-zinc-950 text-zinc-300 border border-zinc-800">React</span>
-              <span class="inline-block px-2 py-0.5 rounded text-[11px] font-mono bg-zinc-950 text-zinc-300 border border-zinc-800">TypeScript</span>
-              <span class="inline-block px-2 py-0.5 rounded text-[11px] font-mono bg-zinc-950 text-indigo-300 border border-indigo-900/60">IA Generativa</span>
+              <span class="inline-block px-2 py-0.5 rounded text-[11px] font-mono bg-[#090A1E] text-[#FFC2E0]/90 border border-[#2A1651]">TypeScript</span>
+              <span class="inline-block px-2 py-0.5 rounded text-[11px] font-mono bg-[#090A1E] text-[#FFC2E0]/90 border border-[#2A1651]">Nx Monorepo</span>
+              <span class="inline-block px-2 py-0.5 rounded text-[11px] font-mono bg-[#090A1E] text-[#FFC2E0]/90 border border-[#2A1651]">pnpm</span>
             </div>
-            <div class="pt-2 border-t border-zinc-800/80">
-              <a href="https://github.com/devandreai/lorcana-chunks-study" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-semibold text-indigo-400 hover:text-indigo-300">
+            <div class="pt-2 border-t border-[#2A1651]">
+              <a href="https://github.com/devandreai/lorcana-chunks-study" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-semibold text-[#E05297] hover:text-[#FFC2E0] transition-colors">
                 <span>Ver repositório no GitHub</span>
                 <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
               </a>
@@ -321,159 +402,73 @@
           </div>
         </div>
 
-        <!-- Project 2: Fastify Enterprise Monorepo -->
-        <div class="rounded-2xl p-6 bg-zinc-900/70 border border-zinc-800 hover:border-zinc-700 hover:bg-zinc-900 transition-all flex flex-col justify-between group">
+        <!-- Project 4: Automação Voluntária -->
+        <div class="rounded-2xl p-6 bg-[#130D2B]/80 border border-[#7B2CBF]/30 hover:border-[#E05297]/60 hover:bg-[#191138] transition-all flex flex-col justify-between group">
           <div class="space-y-3">
             <div class="flex items-center justify-between gap-2">
-              <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-mono font-medium border bg-zinc-800 text-zinc-300 border-zinc-700">
-                Enterprise
+              <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-mono font-medium border bg-[#2A1651]/70 text-[#FFC2E0] border-[#7B2CBF]/45">
+                Operação · Voluntário
               </span>
-              <a href="https://github.com/devandreai/poc-fastify-nx-redis-grafana" target="_blank" rel="noopener noreferrer" class="text-zinc-400 hover:text-white transition-colors" title="Ver no GitHub">
-                <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
-              </a>
             </div>
             <div>
-              <h4 class="text-lg font-bold text-white group-hover:text-indigo-400 transition-colors">
-                Fastify Enterprise Monorepo
+              <h4 class="text-lg font-bold text-white group-hover:text-[#FFC2E0] transition-colors">
+                Automação de Fluxo de Dublagens
               </h4>
               <p class="text-xs font-mono text-zinc-400 mt-0.5">
-                Alta Performance & Observabilidade
+                Google Apps Script, Permissões &amp; Deploy
               </p>
             </div>
-            <p class="text-xs sm:text-sm text-zinc-400 leading-relaxed">
-              Arquitetura de microsserviço de alta vazão com Fastify e Nx Monorepo. Implementação de cache em memória com Redis, persistência com MongoDB e telemetria completa via Grafana.
+            <p class="text-xs sm:text-sm text-zinc-300/85 leading-relaxed">
+              Sistema interno em projeto comunitário integrando Sheets, Docs e Drive para automatizar pastas, roteiros e controle de permissões, mantido com Git, ESLint, testes e script de deploy.
             </p>
           </div>
           <div class="pt-6 space-y-4">
             <div class="flex flex-wrap gap-1.5">
-              <span class="inline-block px-2 py-0.5 rounded text-[11px] font-mono bg-zinc-950 text-zinc-300 border border-zinc-800">Fastify</span>
-              <span class="inline-block px-2 py-0.5 rounded text-[11px] font-mono bg-zinc-950 text-zinc-300 border border-zinc-800">Nx Monorepo</span>
-              <span class="inline-block px-2 py-0.5 rounded text-[11px] font-mono bg-zinc-950 text-zinc-300 border border-zinc-800">Redis</span>
-              <span class="inline-block px-2 py-0.5 rounded text-[11px] font-mono bg-zinc-950 text-zinc-300 border border-zinc-800">MongoDB</span>
-              <span class="inline-block px-2 py-0.5 rounded text-[11px] font-mono bg-zinc-950 text-zinc-300 border border-zinc-800">Grafana</span>
+              <span class="inline-block px-2 py-0.5 rounded text-[11px] font-mono bg-[#090A1E] text-[#FFC2E0]/90 border border-[#2A1651]">Apps Script</span>
+              <span class="inline-block px-2 py-0.5 rounded text-[11px] font-mono bg-[#090A1E] text-[#FFC2E0]/90 border border-[#2A1651]">Permissões</span>
+              <span class="inline-block px-2 py-0.5 rounded text-[11px] font-mono bg-[#090A1E] text-[#FFC2E0]/90 border border-[#2A1651]">ESLint &amp; Testes</span>
+              <span class="inline-block px-2 py-0.5 rounded text-[11px] font-mono bg-[#090A1E] text-[#FFC2E0]/90 border border-[#2A1651]">Deploy</span>
             </div>
-            <div class="pt-2 border-t border-zinc-800/80">
-              <a href="https://github.com/devandreai/poc-fastify-nx-redis-grafana" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-semibold text-indigo-400 hover:text-indigo-300">
-                <span>Ver repositório no GitHub</span>
+            <div class="pt-2 border-t border-[#2A1651]">
+              <a href="#experiencia" class="inline-flex items-center gap-1.5 text-xs font-semibold text-[#E05297] hover:text-[#FFC2E0] transition-colors">
+                <span>Ver contexto na trajetória</span>
                 <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
               </a>
             </div>
           </div>
         </div>
 
-        <!-- Project 3: AWS Serverless Terraform -->
-        <div class="rounded-2xl p-6 bg-zinc-900/70 border border-zinc-800 hover:border-zinc-700 hover:bg-zinc-900 transition-all flex flex-col justify-between group">
+        <!-- Project 5: Portfolio -->
+        <div class="rounded-2xl p-6 bg-[#130D2B]/80 border border-[#7B2CBF]/30 hover:border-[#E05297]/60 hover:bg-[#191138] transition-all flex flex-col justify-between group">
           <div class="space-y-3">
             <div class="flex items-center justify-between gap-2">
-              <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-mono font-medium border bg-amber-500/10 text-amber-400 border-amber-500/30">
-                Cloud AWS
+              <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-mono font-medium border bg-[#2A1651]/70 text-[#FFC2E0] border-[#7B2CBF]/45">
+                Web · Portfólio
               </span>
-              <a href="https://github.com/devandreai/terraform-aws-nodejs-serverless" target="_blank" rel="noopener noreferrer" class="text-zinc-400 hover:text-white transition-colors" title="Ver no GitHub">
+              <a href="https://github.com/devandreai/devandreai.github.io" target="_blank" rel="noopener noreferrer" class="text-zinc-400 hover:text-[#FFC2E0] transition-colors" title="Ver no GitHub">
                 <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
               </a>
             </div>
             <div>
-              <h4 class="text-lg font-bold text-white group-hover:text-indigo-400 transition-colors">
-                AWS Serverless IaC
+              <h4 class="text-lg font-bold text-white group-hover:text-[#FFC2E0] transition-colors">
+                devandreai.github.io
               </h4>
               <p class="text-xs font-mono text-zinc-400 mt-0.5">
-                Infraestrutura como Código com Terraform
+                Site Pessoal &amp; Vitrine Técnica
               </p>
             </div>
-            <p class="text-xs sm:text-sm text-zinc-400 leading-relaxed">
-              Automação completa de infraestrutura na nuvem AWS via Terraform (IaC). Provisionamento de AWS Lambda em Node.js, API Gateway, S3 e observabilidade no CloudWatch.
+            <p class="text-xs sm:text-sm text-zinc-300/85 leading-relaxed">
+              Portfólio estático em HTML5, TailwindCSS v4 e JavaScript vanilla, hospedado no GitHub Pages e alinhado à identidade visual Midnight Bloom.
             </p>
           </div>
           <div class="pt-6 space-y-4">
             <div class="flex flex-wrap gap-1.5">
-              <span class="inline-block px-2 py-0.5 rounded text-[11px] font-mono bg-zinc-950 text-zinc-300 border border-zinc-800">AWS Lambda</span>
-              <span class="inline-block px-2 py-0.5 rounded text-[11px] font-mono bg-zinc-950 text-zinc-300 border border-zinc-800">Terraform</span>
-              <span class="inline-block px-2 py-0.5 rounded text-[11px] font-mono bg-zinc-950 text-zinc-300 border border-zinc-800">IaC</span>
-              <span class="inline-block px-2 py-0.5 rounded text-[11px] font-mono bg-zinc-950 text-zinc-300 border border-zinc-800">Node.js</span>
-              <span class="inline-block px-2 py-0.5 rounded text-[11px] font-mono bg-zinc-950 text-zinc-300 border border-zinc-800">CloudWatch</span>
+              <span class="inline-block px-2 py-0.5 rounded text-[11px] font-mono bg-[#090A1E] text-[#FFC2E0]/90 border border-[#2A1651]">HTML5</span>
+              <span class="inline-block px-2 py-0.5 rounded text-[11px] font-mono bg-[#090A1E] text-[#FFC2E0]/90 border border-[#2A1651]">TailwindCSS v4</span>
+              <span class="inline-block px-2 py-0.5 rounded text-[11px] font-mono bg-[#090A1E] text-[#FFC2E0]/90 border border-[#2A1651]">GitHub Pages</span>
             </div>
-            <div class="pt-2 border-t border-zinc-800/80">
-              <a href="https://github.com/devandreai/terraform-aws-nodejs-serverless" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-semibold text-indigo-400 hover:text-indigo-300">
-                <span>Ver repositório no GitHub</span>
-                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
-              </a>
-            </div>
-          </div>
-        </div>
-
-        <!-- Project 4: RabbitMQ Event-Driven -->
-        <div class="rounded-2xl p-6 bg-zinc-900/70 border border-zinc-800 hover:border-zinc-700 hover:bg-zinc-900 transition-all flex flex-col justify-between group">
-          <div class="space-y-3">
-            <div class="flex items-center justify-between gap-2">
-              <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-mono font-medium border bg-zinc-800 text-zinc-300 border-zinc-700">
-                Mensageria
-              </span>
-              <a href="https://github.com/devandreai/poc-nodejs-mongo-rabbitmq" target="_blank" rel="noopener noreferrer" class="text-zinc-400 hover:text-white transition-colors" title="Ver no GitHub">
-                <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
-              </a>
-            </div>
-            <div>
-              <h4 class="text-lg font-bold text-white group-hover:text-indigo-400 transition-colors">
-                Arquitetura com RabbitMQ
-              </h4>
-              <p class="text-xs font-mono text-zinc-400 mt-0.5">
-                Processamento Assíncrono & Eventos
-              </p>
-            </div>
-            <p class="text-xs sm:text-sm text-zinc-400 leading-relaxed">
-              Comunicação entre serviços orientada a eventos. Padrão Publisher/Subscriber com RabbitMQ para processamento assíncrono resiliente e persistência NoSQL em MongoDB.
-            </p>
-          </div>
-          <div class="pt-6 space-y-4">
-            <div class="flex flex-wrap gap-1.5">
-              <span class="inline-block px-2 py-0.5 rounded text-[11px] font-mono bg-zinc-950 text-zinc-300 border border-zinc-800">Node.js</span>
-              <span class="inline-block px-2 py-0.5 rounded text-[11px] font-mono bg-zinc-950 text-zinc-300 border border-zinc-800">RabbitMQ</span>
-              <span class="inline-block px-2 py-0.5 rounded text-[11px] font-mono bg-zinc-950 text-zinc-300 border border-zinc-800">MongoDB</span>
-              <span class="inline-block px-2 py-0.5 rounded text-[11px] font-mono bg-zinc-950 text-zinc-300 border border-zinc-800">Event-Driven</span>
-              <span class="inline-block px-2 py-0.5 rounded text-[11px] font-mono bg-zinc-950 text-zinc-300 border border-zinc-800">Docker</span>
-            </div>
-            <div class="pt-2 border-t border-zinc-800/80">
-              <a href="https://github.com/devandreai/poc-nodejs-mongo-rabbitmq" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-semibold text-indigo-400 hover:text-indigo-300">
-                <span>Ver repositório no GitHub</span>
-                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
-              </a>
-            </div>
-          </div>
-        </div>
-
-        <!-- Project 5: Vitest & Zod Clean API -->
-        <div class="rounded-2xl p-6 bg-zinc-900/70 border border-zinc-800 hover:border-zinc-700 hover:bg-zinc-900 transition-all flex flex-col justify-between group">
-          <div class="space-y-3">
-            <div class="flex items-center justify-between gap-2">
-              <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-mono font-medium border bg-emerald-500/10 text-emerald-400 border-emerald-500/30">
-                Qualidade / TDD
-              </span>
-              <a href="https://github.com/devandreai/api-node-express-vitest" target="_blank" rel="noopener noreferrer" class="text-zinc-400 hover:text-white transition-colors" title="Ver no GitHub">
-                <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
-              </a>
-            </div>
-            <div>
-              <h4 class="text-lg font-bold text-white group-hover:text-indigo-400 transition-colors">
-                API RESTful com Vitest & Zod
-              </h4>
-              <p class="text-xs font-mono text-zinc-400 mt-0.5">
-                Contratos Estritos & Testes Automatizados
-              </p>
-            </div>
-            <p class="text-xs sm:text-sm text-zinc-400 leading-relaxed">
-              API em camadas limpas com validação rigorosa de schemas de dados via Zod, persistência com Prisma ORM e suíte robusta de testes automatizados com Vitest.
-            </p>
-          </div>
-          <div class="pt-6 space-y-4">
-            <div class="flex flex-wrap gap-1.5">
-              <span class="inline-block px-2 py-0.5 rounded text-[11px] font-mono bg-zinc-950 text-zinc-300 border border-zinc-800">TypeScript</span>
-              <span class="inline-block px-2 py-0.5 rounded text-[11px] font-mono bg-zinc-950 text-zinc-300 border border-zinc-800">Vitest</span>
-              <span class="inline-block px-2 py-0.5 rounded text-[11px] font-mono bg-zinc-950 text-zinc-300 border border-zinc-800">Zod</span>
-              <span class="inline-block px-2 py-0.5 rounded text-[11px] font-mono bg-zinc-950 text-zinc-300 border border-zinc-800">Prisma</span>
-              <span class="inline-block px-2 py-0.5 rounded text-[11px] font-mono bg-zinc-950 text-zinc-300 border border-zinc-800">Clean Architecture</span>
-            </div>
-            <div class="pt-2 border-t border-zinc-800/80">
-              <a href="https://github.com/devandreai/api-node-express-vitest" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-semibold text-indigo-400 hover:text-indigo-300">
+            <div class="pt-2 border-t border-[#2A1651]">
+              <a href="https://github.com/devandreai/devandreai.github.io" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-semibold text-[#E05297] hover:text-[#FFC2E0] transition-colors">
                 <span>Ver repositório no GitHub</span>
                 <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
               </a>
@@ -487,85 +482,85 @@
   </section>
 
   <!-- Tech Stack Section -->
-  <section id="tecnologias" class="py-16 md:py-24 border-b border-zinc-800/80 bg-zinc-900/20">
+  <section id="tecnologias" class="py-16 md:py-24 border-b border-[#2A1651] bg-[#130D2B]/35">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 
       <div class="text-center max-w-2xl mx-auto mb-12 space-y-3">
-        <h2 class="text-xs font-mono font-bold tracking-wider uppercase text-indigo-400">
-          Ferramentas & Tecnologias
+        <h2 class="text-xs font-mono font-bold tracking-wider uppercase text-[#E05297]">
+          Base Comprovada &amp; Evolução
         </h2>
         <h3 class="text-3xl font-extrabold text-white">
-          Stack Técnica de Backend
+          Competências Técnicas
         </h3>
-        <p class="text-sm sm:text-base text-zinc-400">
-          Linguagens, frameworks, mensageria e serviços de nuvem utilizados no dia a dia.
+        <p class="text-sm sm:text-base text-zinc-300/85">
+          Separação transparente entre experiência profissional comprovada e competências em aprofundamento para Cloud &amp; DevOps.
         </p>
       </div>
 
       <!-- Categories Grid -->
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
 
-        <!-- Backend & Runtimes -->
-        <div class="rounded-2xl p-6 bg-zinc-900/60 border border-zinc-800 space-y-4">
-          <div class="flex items-center gap-2 text-indigo-400 font-semibold text-sm">
-            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"/></svg>
-            <span>Backend & Runtimes</span>
+        <!-- Engenharia Backend -->
+        <div class="rounded-2xl p-6 bg-[#130D2B]/80 border border-[#7B2CBF]/30 space-y-4">
+          <div class="flex items-center gap-2 text-[#FFC2E0] font-semibold text-sm">
+            <svg class="w-5 h-5 text-[#E05297]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"/></svg>
+            <span>Engenharia Backend</span>
           </div>
-          <ul class="space-y-2 text-sm text-zinc-300">
-            <li class="flex items-center justify-between"><span>Node.js</span><span class="text-xs text-zinc-500 font-mono">Principal</span></li>
-            <li class="flex items-center justify-between"><span>TypeScript</span><span class="text-xs text-zinc-500 font-mono">Principal</span></li>
-            <li class="flex items-center justify-between"><span>Fastify</span><span class="text-xs text-zinc-500 font-mono">Framework</span></li>
-            <li class="flex items-center justify-between"><span>Nest.js</span><span class="text-xs text-zinc-500 font-mono">Framework</span></li>
-            <li class="flex items-center justify-between"><span>Express.js</span><span class="text-xs text-zinc-500 font-mono">Framework</span></li>
-            <li class="flex items-center justify-between"><span>Nx Monorepo</span><span class="text-xs text-zinc-500 font-mono">Tooling</span></li>
+          <ul class="space-y-2 text-sm text-zinc-200">
+            <li class="flex items-center justify-between"><span>Go (Golang)</span><span class="text-xs text-zinc-400 font-mono">Produção</span></li>
+            <li class="flex items-center justify-between"><span>Node.js &amp; TS</span><span class="text-xs text-zinc-400 font-mono">Produção</span></li>
+            <li class="flex items-center justify-between"><span>Fastify</span><span class="text-xs text-zinc-400 font-mono">APIs</span></li>
+            <li class="flex items-center justify-between"><span>Nx Monorepo</span><span class="text-xs text-zinc-400 font-mono">Arquitetura</span></li>
+            <li class="flex items-center justify-between"><span>REST &amp; SOAP</span><span class="text-xs text-zinc-400 font-mono">Integrações</span></li>
+            <li class="flex items-center justify-between"><span>Flutter / Dart</span><span class="text-xs text-zinc-400 font-mono">Estágio</span></li>
           </ul>
         </div>
 
-        <!-- Cloud & Infra -->
-        <div class="rounded-2xl p-6 bg-zinc-900/60 border border-zinc-800 space-y-4">
-          <div class="flex items-center gap-2 text-amber-400 font-semibold text-sm">
-            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 15a4 4 0 004 4h9a5 5 0 10-.1-9.999 5.002 5.002 0 00-9.78 2.096A4.001 4.001 0 003 15z"/></svg>
-            <span>Cloud & DevOps</span>
+        <!-- Cloud, Operação & Segurança -->
+        <div class="rounded-2xl p-6 bg-[#130D2B]/80 border border-[#7B2CBF]/30 space-y-4">
+          <div class="flex items-center gap-2 text-[#FFC2E0] font-semibold text-sm">
+            <svg class="w-5 h-5 text-[#E05297]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 15a4 4 0 004 4h9a5 5 0 10-.1-9.999 5.002 5.002 0 00-9.78 2.096A4.001 4.001 0 003 15z"/></svg>
+            <span>Cloud &amp; Operação</span>
           </div>
-          <ul class="space-y-2 text-sm text-zinc-300">
-            <li class="flex items-center justify-between"><span>Amazon AWS</span><span class="text-xs text-amber-500/90 font-mono">3x Certificado</span></li>
-            <li class="flex items-center justify-between"><span>Docker</span><span class="text-xs text-zinc-500 font-mono">Containers</span></li>
-            <li class="flex items-center justify-between"><span>Linux</span><span class="text-xs text-zinc-500 font-mono">Daily-driver</span></li>
-            <li class="flex items-center justify-between"><span>Terraform</span><span class="text-xs text-zinc-500 font-mono">IaC</span></li>
-            <li class="flex items-center justify-between"><span>Bash / Shell</span><span class="text-xs text-zinc-500 font-mono">Automação</span></li>
-            <li class="flex items-center justify-between"><span>Git & GitHub</span><span class="text-xs text-zinc-500 font-mono">CI/CD</span></li>
+          <ul class="space-y-2 text-sm text-zinc-200">
+            <li class="flex items-center justify-between"><span>Amazon AWS</span><span class="text-xs text-[#FFC2E0] font-mono">3x Cert.</span></li>
+            <li class="flex items-center justify-between"><span>S3 · CloudFront</span><span class="text-xs text-zinc-400 font-mono">Route 53 · ACM</span></li>
+            <li class="flex items-center justify-between"><span>Linux</span><span class="text-xs text-zinc-400 font-mono">Uso diário</span></li>
+            <li class="flex items-center justify-between"><span>Docker</span><span class="text-xs text-zinc-400 font-mono">Containers</span></li>
+            <li class="flex items-center justify-between"><span>Bash &amp; Git</span><span class="text-xs text-zinc-400 font-mono">Automação</span></li>
+            <li class="flex items-center justify-between"><span>War Room</span><span class="text-xs text-zinc-400 font-mono">Incidentes</span></li>
           </ul>
         </div>
 
-        <!-- Bancos & Mensageria -->
-        <div class="rounded-2xl p-6 bg-zinc-900/60 border border-zinc-800 space-y-4">
-          <div class="flex items-center gap-2 text-emerald-400 font-semibold text-sm">
-            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 7v10c0 2 1.5 3 3.5 3h9c2 0 3.5-1 3.5-3V7M4 7c0-2 1.5-3 3.5-3h9c2 0 3.5 1 3.5 3M4 7s1.5 2 8 2 8-2 8-2"/></svg>
-            <span>Dados & Mensageria</span>
+        <!-- Dados & Mensageria -->
+        <div class="rounded-2xl p-6 bg-[#130D2B]/80 border border-[#7B2CBF]/30 space-y-4">
+          <div class="flex items-center gap-2 text-[#FFC2E0] font-semibold text-sm">
+            <svg class="w-5 h-5 text-[#E05297]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 7v10c0 2 1.5 3 3.5 3h9c2 0 3.5-1 3.5-3V7M4 7c0-2 1.5-3 3.5-3h9c2 0 3.5 1 3.5 3M4 7s1.5 2 8 2 8-2 8-2"/></svg>
+            <span>Dados &amp; Mensageria</span>
           </div>
-          <ul class="space-y-2 text-sm text-zinc-300">
-            <li class="flex items-center justify-between"><span>PostgreSQL</span><span class="text-xs text-zinc-500 font-mono">Relacional</span></li>
-            <li class="flex items-center justify-between"><span>MongoDB</span><span class="text-xs text-zinc-500 font-mono">NoSQL</span></li>
-            <li class="flex items-center justify-between"><span>Redis</span><span class="text-xs text-zinc-500 font-mono">Cache / Key-value</span></li>
-            <li class="flex items-center justify-between"><span>RabbitMQ</span><span class="text-xs text-zinc-500 font-mono">Filas</span></li>
-            <li class="flex items-center justify-between"><span>Apache Kafka</span><span class="text-xs text-zinc-500 font-mono">Streaming/ETL</span></li>
-            <li class="flex items-center justify-between"><span>Grafana</span><span class="text-xs text-zinc-500 font-mono">Métricas</span></li>
+          <ul class="space-y-2 text-sm text-zinc-200">
+            <li class="flex items-center justify-between"><span>RabbitMQ</span><span class="text-xs text-zinc-400 font-mono">Filas</span></li>
+            <li class="flex items-center justify-between"><span>Apache Kafka</span><span class="text-xs text-zinc-400 font-mono">Eventos / ETL</span></li>
+            <li class="flex items-center justify-between"><span>SQL / Postgres</span><span class="text-xs text-zinc-400 font-mono">Relacional</span></li>
+            <li class="flex items-center justify-between"><span>MongoDB</span><span class="text-xs text-zinc-400 font-mono">NoSQL</span></li>
+            <li class="flex items-center justify-between"><span>Apps Script</span><span class="text-xs text-zinc-400 font-mono">Voluntário</span></li>
+            <li class="flex items-center justify-between"><span>ESLint &amp; Testes</span><span class="text-xs text-zinc-400 font-mono">Qualidade</span></li>
           </ul>
         </div>
 
-        <!-- Qualidade & GenAI -->
-        <div class="rounded-2xl p-6 bg-zinc-900/60 border border-zinc-800 space-y-4">
-          <div class="flex items-center gap-2 text-purple-400 font-semibold text-sm">
-            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
-            <span>Qualidade & IA</span>
+        <!-- Em Aprofundamento (Cloud/DevOps) -->
+        <div class="rounded-2xl p-6 bg-[#130D2B]/80 border border-[#E05297]/40 space-y-4">
+          <div class="flex items-center gap-2 text-[#FFC2E0] font-semibold text-sm">
+            <svg class="w-5 h-5 text-[#E05297]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+            <span>Em Aprofundamento</span>
           </div>
-          <ul class="space-y-2 text-sm text-zinc-300">
-            <li class="flex items-center justify-between"><span>Vitest / Jest</span><span class="text-xs text-zinc-500 font-mono">Testes Unitários</span></li>
-            <li class="flex items-center justify-between"><span>Zod</span><span class="text-xs text-zinc-500 font-mono">Validação Schema</span></li>
-            <li class="flex items-center justify-between"><span>Prisma ORM</span><span class="text-xs text-zinc-500 font-mono">Modelagem</span></li>
-            <li class="flex items-center justify-between"><span>Google Gemini API</span><span class="text-xs text-zinc-500 font-mono">GenAI</span></li>
-            <li class="flex items-center justify-between"><span>Antigravity</span><span class="text-xs text-zinc-500 font-mono">Agentes IA</span></li>
-            <li class="flex items-center justify-between"><span>Clean Architecture</span><span class="text-xs text-zinc-500 font-mono">Padrões</span></li>
+          <ul class="space-y-2 text-sm text-zinc-200">
+            <li class="flex items-center justify-between"><span>Python</span><span class="text-xs text-[#E05297] font-mono">Scripting</span></li>
+            <li class="flex items-center justify-between"><span>Microsoft Azure</span><span class="text-xs text-[#E05297] font-mono">Cloud</span></li>
+            <li class="flex items-center justify-between"><span>CI/CD (YAML)</span><span class="text-xs text-[#E05297] font-mono">Pipelines</span></li>
+            <li class="flex items-center justify-between"><span>IaC</span><span class="text-xs text-[#E05297] font-mono">Reprodução</span></li>
+            <li class="flex items-center justify-between"><span>Segurança Ops</span><span class="text-xs text-[#E05297] font-mono">Segredos/IAM</span></li>
+            <li class="flex items-center justify-between"><span>Observabilidade</span><span class="text-xs text-[#E05297] font-mono">Logs/Alertas</span></li>
           </ul>
         </div>
 
@@ -575,56 +570,95 @@
   </section>
 
   <!-- Experience / Background Section -->
-  <section class="py-16 md:py-24 border-b border-zinc-800/80">
+  <section id="experiencia" class="py-16 md:py-24 border-b border-[#2A1651]">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 
       <div class="max-w-2xl mb-12 space-y-2">
-        <h2 class="text-xs font-mono font-bold tracking-wider uppercase text-indigo-400">
-          Trajetória Profissional
+        <h2 class="text-xs font-mono font-bold tracking-wider uppercase text-[#E05297]">
+          Experiência, Voluntariado &amp; Formação
         </h2>
         <h3 class="text-3xl font-extrabold text-white">
-          Experiência Comprovada
+          Trajetória Profissional
         </h3>
       </div>
 
-      <div class="space-y-8 border-l-2 border-zinc-800 pl-6 ml-2">
+      <div class="space-y-8 border-l-2 border-[#2A1651] pl-6 ml-2">
 
         <!-- Mundiale -->
         <div class="relative space-y-2">
-          <span class="absolute -left-[31px] top-1.5 w-3 h-3 rounded-full bg-indigo-500 ring-4 ring-zinc-950"></span>
+          <span class="absolute -left-[31px] top-1.5 w-3 h-3 rounded-full bg-[#E05297] ring-4 ring-[#090A1E]"></span>
           <div class="flex flex-wrap items-center justify-between gap-2">
-            <h4 class="text-lg font-bold text-white">Mundiale · Squad de Inovação & POCs</h4>
-            <span class="text-xs font-mono text-zinc-400">Jan/2026 – Fev/2026</span>
+            <h4 class="text-lg font-bold text-white">Mundiale · Desenvolvedor de Software Backend</h4>
+            <span class="text-xs font-mono text-zinc-400">Fev/2026 – Set/2026 · Remoto</span>
           </div>
-          <p class="text-xs font-medium text-indigo-400 font-mono">Desenvolvedor Backend (Fastify · Nx · RabbitMQ · GenAI)</p>
-          <p class="text-sm text-zinc-400 leading-relaxed">
-            Atuação na squad de prototipagem e validação rápida de novas tecnologias para clientes enterprise (Unimed, Consórcio Mycon, ClubJoy). Desenvolvimento de serviços de mensageria com RabbitMQ e incorporação prática de GenAI (Gemini API e Antigravity) para aceleração de testes e refatorações.
+          <p class="text-xs font-medium text-[#FFC2E0] font-mono">Node.js · TypeScript · Fastify · Nx Monorepo · RabbitMQ</p>
+          <p class="text-sm text-zinc-300/85 leading-relaxed">
+            Desenvolvimento e sustentação de microsserviços para fluxos conversacionais usando Node.js, TypeScript e Fastify, atuação em monorepo corporativo com Nx e comunicação assíncrona com RabbitMQ para desacoplar serviços e distribuir carga entre workers.
           </p>
         </div>
 
-        <!-- ioasys / CVC Corp -->
+        <!-- Freelance -->
         <div class="relative space-y-2">
-          <span class="absolute -left-[31px] top-1.5 w-3 h-3 rounded-full bg-indigo-500 ring-4 ring-zinc-950"></span>
+          <span class="absolute -left-[31px] top-1.5 w-3 h-3 rounded-full bg-[#7B2CBF] ring-4 ring-[#090A1E]"></span>
           <div class="flex flex-wrap items-center justify-between gap-2">
-            <h4 class="text-lg font-bold text-white">ioasys · Squad CVC Corp</h4>
-            <span class="text-xs font-mono text-zinc-400">Jul/2021 – Mar/2023</span>
+            <h4 class="text-lg font-bold text-white">Desenvolvedor Web Freelancer</h4>
+            <span class="text-xs font-mono text-zinc-400">Jun/2024 – Jan/2026 · Remoto</span>
           </div>
-          <p class="text-xs font-medium text-indigo-400 font-mono">Desenvolvedor Backend (Golang · Docker · Apache Kafka · ETL)</p>
-          <p class="text-sm text-zinc-400 leading-relaxed">
-            Engenharia de esteiras de ETL e microsserviços de alto volume para processamento de pacotes de viagens com publicação de eventos em Apache Kafka. Atuação em War Rooms para resolução de gargalos de memória em produção e instrutor técnico no programa ioasys Camp.
+          <p class="text-xs font-medium text-[#FFC2E0] font-mono">AWS S3 · CloudFront · Route 53 · ACM (HTTPS/TLS)</p>
+          <p class="text-sm text-zinc-300/85 leading-relaxed">
+            Entrega de três sites para dois clientes (vitrine de produtos, site institucional e landing page), publicados como conteúdo estático em AWS S3 e CloudFront, com domínio no Route 53 e HTTPS/TLS via ACM.
+          </p>
+        </div>
+
+        <!-- Voluntariado -->
+        <div class="relative space-y-2">
+          <span class="absolute -left-[31px] top-1.5 w-3 h-3 rounded-full bg-[#7B2CBF] ring-4 ring-[#090A1E]"></span>
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <h4 class="text-lg font-bold text-white">Projeto Voluntário · Desenvolvedor de Automações</h4>
+            <span class="text-xs font-mono text-zinc-400">Nov/2023 – Atual · Remoto</span>
+          </div>
+          <p class="text-xs font-medium text-[#FFC2E0] font-mono">Google Apps Script · Sheets/Docs/Drive · Permissões · Git · ESLint · Testes · Deploy</p>
+          <p class="text-sm text-zinc-300/85 leading-relaxed">
+            Automação do fluxo de produção de dublagens integrando Google Sheets, Docs e Drive para organização de pastas, roteiros e gestão de permissões, mantida com controle de versão em Git, lint, testes automatizados e script de deploy.
+          </p>
+        </div>
+
+        <!-- ioasys Backend -->
+        <div class="relative space-y-2">
+          <span class="absolute -left-[31px] top-1.5 w-3 h-3 rounded-full bg-[#E05297] ring-4 ring-[#090A1E]"></span>
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <h4 class="text-lg font-bold text-white">ioasys · Desenvolvedor de Software Backend (Projeto CVC Corp)</h4>
+            <span class="text-xs font-mono text-zinc-400">Ago/2022 – Mar/2023 · Remoto</span>
+          </div>
+          <p class="text-xs font-medium text-[#FFC2E0] font-mono">Go · Microsserviços · ETL · Apache Kafka · War Room</p>
+          <p class="text-sm text-zinc-300/85 leading-relaxed">
+            Desenvolvimento e sustentação em Go de microsserviços e esteiras de ETL para processamento de dados de pacotes de viagem, publicação e consumo de eventos em Apache Kafka e atuação em war room de produção para investigar gargalos e restabelecer estabilidade.
+          </p>
+        </div>
+
+        <!-- ioasys Estágio -->
+        <div class="relative space-y-2">
+          <span class="absolute -left-[31px] top-1.5 w-3 h-3 rounded-full bg-[#7B2CBF] ring-4 ring-[#090A1E]"></span>
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <h4 class="text-lg font-bold text-white">ioasys · Estagiário de Desenvolvimento Mobile (Projeto CVC Corp)</h4>
+            <span class="text-xs font-mono text-zinc-400">Jul/2021 – Jul/2022 · Remoto</span>
+          </div>
+          <p class="text-xs font-medium text-[#FFC2E0] font-mono">Flutter · REST &amp; SOAP · Git · ioasys Camp (Mentor)</p>
+          <p class="text-sm text-zinc-300/85 leading-relaxed">
+            Desenvolvimento mobile com Flutter, integração a serviços REST e SOAP e mentoria de novos desenvolvedores na 4ª edição do ioasys Camp.
           </p>
         </div>
 
         <!-- Formação -->
         <div class="relative space-y-2">
-          <span class="absolute -left-[31px] top-1.5 w-3 h-3 rounded-full bg-indigo-500 ring-4 ring-zinc-950"></span>
+          <span class="absolute -left-[31px] top-1.5 w-3 h-3 rounded-full bg-[#FFC2E0] ring-4 ring-[#090A1E]"></span>
           <div class="flex flex-wrap items-center justify-between gap-2">
             <h4 class="text-lg font-bold text-white">PUC Minas</h4>
             <span class="text-xs font-mono text-zinc-400">2019 – 2023</span>
           </div>
-          <p class="text-xs font-medium text-indigo-400 font-mono">Bacharelado em Sistemas de Informação</p>
-          <p class="text-sm text-zinc-400 leading-relaxed">
-            Formação superior com sólida base em engenharia de software, modelagem de banco de dados, redes e arquiteturas de sistemas distribuídos.
+          <p class="text-xs font-medium text-[#FFC2E0] font-mono">Bacharelado em Sistemas de Informação</p>
+          <p class="text-sm text-zinc-300/85 leading-relaxed">
+            Formação superior em engenharia de software, modelagem de banco de dados, redes e arquiteturas distribuídas (complementada por formação técnica em Eletrotécnica pelo SESI SENAI Betim).
           </p>
         </div>
 
@@ -634,20 +668,20 @@
   </section>
 
   <!-- Footer -->
-  <footer class="mt-auto py-12 bg-zinc-950 border-t border-zinc-850">
+  <footer class="mt-auto py-12 bg-[#090A1E] border-t border-[#2A1651]">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-6">
 
       <div class="space-y-1 text-center md:text-left">
-        <p class="text-sm font-semibold text-zinc-200">André Valverde · Engenharia de Backend</p>
-        <p class="text-xs text-zinc-500">Desenvolvido com TailwindCSS v4 & Vanilla JavaScript.</p>
+        <p class="text-sm font-semibold text-zinc-100">André Valverde · <span class="font-mono text-[#FFC2E0]">@devandreai</span></p>
+        <p class="text-xs text-zinc-400">Engenharia de Software Backend, Cloud, DevOps &amp; Automação.</p>
       </div>
 
-      <div class="flex items-center gap-4 text-sm text-zinc-400">
-        <a href="https://github.com/devandreai" target="_blank" class="hover:text-white transition-colors">GitHub</a>
-        <a href="https://www.linkedin.com/in/devandreai" target="_blank" class="hover:text-white transition-colors">LinkedIn</a>
-        <a href="https://www.credly.com/users/devandrets/badges" target="_blank" class="hover:text-white transition-colors">Credly</a>
-        <a href="pages/articles.html" class="hover:text-white transition-colors">Artigos</a>
-        <a href="pages/videos.html" class="hover:text-white transition-colors">Vídeos</a>
+      <div class="flex flex-wrap items-center gap-4 text-sm text-zinc-300">
+        <a href="https://github.com/devandreai" target="_blank" class="hover:text-[#FFC2E0] transition-colors">GitHub</a>
+        <a href="https://www.linkedin.com/in/devandreai" target="_blank" class="hover:text-[#FFC2E0] transition-colors">LinkedIn</a>
+        <a href="https://www.credly.com/users/devandreai" target="_blank" class="hover:text-[#FFC2E0] transition-colors">Credly</a>
+        <a href="pages/articles.html" class="hover:text-[#FFC2E0] transition-colors">Artigos</a>
+        <a href="pages/videos.html" class="hover:text-[#FFC2E0] transition-colors">Vídeos</a>
       </div>
 
     </div>
